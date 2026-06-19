@@ -1,0 +1,251 @@
+
+/* =========================
+   BODY (CASINO BACKGROUND)
+========================= */
+
+body {
+    font-family: Arial, sans-serif;
+    text-align: center;
+
+    margin: 0;
+    padding: 20px;
+
+    min-height: 100vh;
+
+    /* 🎰 Casino Atmosphäre */
+    background:
+        radial-gradient(circle at 20% 20%, rgba(255,255,255,0.08), transparent 40%),
+        radial-gradient(circle at 80% 30%, rgba(255,255,255,0.05), transparent 40%),
+        linear-gradient(135deg, #0f3d2e, #145a32, #0b2e22);
+
+    color: white;
+}
+
+/* =========================
+   TITEL
+========================= */
+
+h1 {
+    font-size: 34px;
+    margin-bottom: 10px;
+    letter-spacing: 1px;
+}
+
+/* =========================
+   BUTTON (GLOW STYLE)
+========================= */
+
+.btn {
+    padding: 12px 25px;
+    border: none;
+    border-radius: 12px;
+
+    background: #2d6cdf;
+    color: white;
+
+    cursor: pointer;
+
+    margin: 20px;
+
+    font-size: 16px;
+
+    box-shadow:
+        0 6px 15px rgba(0,0,0,0.3),
+        0 0 10px rgba(45,108,223,0.3);
+
+    transition: 0.2s;
+}
+
+.btn:hover {
+    transform: scale(1.05);
+    background: #1f4fb8;
+}
+
+.btn:active {
+    transform: scale(0.98);
+}
+
+/* =========================
+   DECK KARTE (GRÜN CASINO)
+========================= */
+
+.karte {
+    width: 180px;
+    height: 260px;
+
+    margin: 30px auto;
+
+    border-radius: 16px;
+
+    background: linear-gradient(145deg, #1faa59, #0f5f34);
+
+    border: 2px solid #0a3f23;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    color: white;
+
+    font-size: 20px;
+    font-weight: 700;
+
+    cursor: pointer;
+
+    user-select: none;
+
+    box-shadow:
+        0 18px 35px rgba(0,0,0,0.45),
+        0 0 20px rgba(0,255,120,0.25);
+
+    transition: 0.25s;
+}
+
+.karte:hover {
+    transform: scale(1.08) rotate(-1deg);
+
+    box-shadow:
+        0 25px 50px rgba(0,0,0,0.55),
+        0 0 30px rgba(0,255,120,0.35);
+}
+
+.karte:active {
+    transform: scale(1.02);
+}
+
+
+/* =========================
+   GEZOGENE KARTE (CASINO CARD)
+========================= */
+
+.card {
+    width: 240px;
+    height: 340px;
+
+    margin: 20px auto;
+
+    border-radius: 18px;
+
+    background: linear-gradient(145deg, #ffffff, #f2f2f2);
+
+    border: 2px solid #111;
+
+    box-shadow:
+        0 20px 45px rgba(0,0,0,0.55),
+        0 0 25px rgba(0,0,0,0.15);
+
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+
+    padding: 15px;
+
+    animation: appear 0.25s ease;
+
+    font-weight: 600;
+
+    transition: 0.25s;
+}
+
+.card:hover {
+    transform: scale(1.03);
+    box-shadow:
+        0 28px 60px rgba(0,0,0,0.65),
+        0 0 30px rgba(0,0,0,0.2);
+}
+
+/* =========================
+   TOP / BOTTOM
+========================= */
+
+.top, .bottom {
+    display: flex;
+    justify-content: space-between;
+
+    font-size: 22px;
+    font-weight: 700;
+}
+
+/* =========================
+   MITTE SYMBOL (BIG IMPACT)
+========================= */
+
+.center {
+    font-size: 85px;
+    text-align: center;
+    font-weight: 900;
+    line-height: 1;
+}
+
+/* =========================
+   AUFGABE
+========================= */
+
+.task {
+    font-size: 14px;
+    font-weight: 600;
+    opacity: 0.85;
+    text-align: center;
+}
+
+/* =========================
+   FARBEN (CASINO STYLE)
+========================= */
+
+.red {
+    color: #d40000;
+}
+
+.black {
+    color: #111;
+}
+
+/* =========================
+   ANIMATION (CARD POP)
+========================= */
+
+@keyframes appear {
+    from {
+        transform: scale(0.8);
+        opacity: 0;
+    }
+    to {
+        transform: scale(1);
+        opacity: 1;
+    }
+}
+
+/* =========================
+   HINT TEXT
+========================= */
+
+.hint {
+    opacity: 0.6;
+    font-size: 16px;
+}
+
+/* =========================
+   MOBILE OPTIMIZATION
+========================= */
+
+@media (max-width: 600px) {
+
+    .karte {
+        width: 150px;
+        height: 220px;
+        font-size: 18px;
+    }
+
+    .card {
+        width: 200px;
+        height: 300px;
+    }
+
+    h1 {
+        font-size: 26px;
+    }
+
+    .btn {
+        width: 80%;
+    }
+}
